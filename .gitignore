@@ -1,0 +1,4 @@
+.sdk-cache/
+replays/
+node_modules/
+*.log
